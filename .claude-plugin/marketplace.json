@@ -1,0 +1,45 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "privascan-marketplace",
+  "description": "Privacy-first document intelligence tools for Claude Code",
+  "owner": {
+    "name": "alpozcan"
+  },
+  "metadata": {
+    "description": "On-device document intelligence powered by Apple Vision — OCR, barcode reading, scanning, classification, and face detection. Nothing ever leaves your Mac.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "privascan",
+      "source": "./",
+      "description": "Privacy-first document intelligence — OCR, barcode reading, document scanning, image classification, and face detection, all processed on-device using Apple Vision. Nothing ever leaves your Mac.",
+      "version": "0.1.0",
+      "author": {
+        "name": "alpozcan"
+      },
+      "homepage": "https://github.com/alpozcan/PrivaScan",
+      "repository": "https://github.com/alpozcan/PrivaScan",
+      "license": "MIT",
+      "keywords": [
+        "ocr",
+        "document-scanning",
+        "barcode",
+        "image-classification",
+        "face-detection",
+        "apple-vision",
+        "privacy",
+        "on-device",
+        "macos"
+      ],
+      "category": "productivity",
+      "tags": [
+        "document-processing",
+        "privacy",
+        "macos",
+        "apple-vision",
+        "on-device"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "privascan",
+  "version": "0.1.0",
+  "description": "Privacy-first document intelligence — OCR, barcode reading, document scanning, image classification, and face detection, all processed on-device using Apple Vision. Nothing ever leaves your Mac.",
+  "author": {
+    "name": "alpozcan",
+    "url": "https://github.com/alpozcan"
+  },
+  "homepage": "https://github.com/alpozcan/PrivaScan",
+  "repository": "https://github.com/alpozcan/PrivaScan",
+  "license": "MIT",
+  "keywords": [
+    "ocr",
+    "document-scanning",
+    "barcode",
+    "image-classification",
+    "face-detection",
+    "apple-vision",
+    "privacy",
+    "on-device",
+    "macos"
+  ],
+  "setup": "bash ${CLAUDE_PLUGIN_ROOT}/setup.sh",
+  "mcpServers": {
+    "privascan": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/.build/release/PrivaScan",
+      "args": []
+    }
+  }
+}
